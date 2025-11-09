@@ -1,0 +1,130 @@
+/*
+
+Properties to use:
+- display
+- flex-direction
+- justify-content
+- align-items
+- gap
+- order
+- flex-grow
+
+- padding
+
+*/
+
+/* Your code here... */
+/* ====== Base Layout ====== */
+header {
+    background-color: #2c3e50;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em 1em;
+}
+
+header h1 {
+    font-size: 1.5em;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1em;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 1.5em;
+}
+
+#alignment .content {
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5em;
+    border-radius: 4px;
+}
+
+.flex-section h2 {
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5em;
+    border-radius: 4px;
+}
+
+.content {
+    padding: 1em 1.5em;
+}
+
+.sub-section {
+    margin-bottom: 1.5em;
+}
+
+.example {
+    display: flex;
+    background-color: #f1f3f5;
+    padding: 1em;
+    border-radius: 4px;
+    margin-top: 0.5em;
+}
+
+#box-content {
+    background-color: #2196f3;
+    color: #fff;
+    padding: 1em 1.5em;
+    border-radius: 4px;
+    margin: 0.25em;
+    align-items: center;
+    font-weight: bold;
+}
+
+.justify-content {
+    justify-content: space-between;
+}
+
+#align-content {
+    align-items: center;
+    height: 10px;
+}
+
+.flex-grow .box {
+    flex-grow: 3;
+}
+
+.grow-2 {
+    flex-grow: 1;
+}
+
+.grow-1 {
+    flex-grow: 1px;
+}
+
+#order .order-1 {
+    order: 1px;
+}
+
+#order .order-2 {
+    order: 2px;
+}
+
+#order .order-3 {
+    order: 3px;
+}
+
+#footer {
+    text-align: center;
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 1em;
+    font-size: 0.9em;
+}
